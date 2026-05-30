@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelTek — Curated Travel Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="TravelTek home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M14 4C14 4 8 10 8 15.5C8 18.5 10.7 21 14 21C17.3 21 20 18.5 20 15.5C20 10 14 4 14 4Z" fill="currentColor" opacity="0.85"/>
+          <path d="M6 13H22M10 8.5L18 19.5" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span>TravelTek</span>
+      </a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navMenu" role="list">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav__cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero__bg">
+      <img
+        src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&q=85&auto=format&fit=crop"
+        alt="Majestic mountain landscape with snow-capped peaks"
+        class="hero__img"
+        fetchpriority="high"
+        width="1400" height="900"
+      />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <span class="hero__tag reveal">Handcrafted journeys across India</span>
+      <h1 class="hero__title reveal reveal--delay-1">
+        Where Every<br/>
+        <em>Journey</em> Becomes<br/>
+        a Story
+      </h1>
+      <p class="hero__sub reveal reveal--delay-2">
+        Curated escapes to the mountains, hills & deserts. Unforgettable moments, expertly planned.
+      </p>
+      <div class="hero__actions reveal reveal--delay-3">
+        <a href="#packages" class="btn btn--primary">Explore Packages</a>
+        <a href="#destinations" class="btn btn--ghost">Our Destinations</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span></span>
+      <p>Scroll to explore</p>
+    </div>
+    <!-- Floating stats -->
+    <div class="hero__stats reveal reveal--delay-3" aria-label="Key statistics">
+      <div class="stat">
+        <strong>12K+</strong>
+        <span>Happy Travellers</span>
+      </div>
+      <div class="stat__divider" aria-hidden="true"></div>
+      <div class="stat">
+        <strong>98%</strong>
+        <span>Satisfaction Rate</span>
+      </div>
+      <div class="stat__divider" aria-hidden="true"></div>
+      <div class="stat">
+        <strong>50+</strong>
+        <span>Destinations</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS MARQUEE -->
+  <section class="marquee-strip" aria-hidden="true">
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>Manali</span><span class="dot">✦</span>
+        <span>Darjeeling</span><span class="dot">✦</span>
+        <span>Mount Abu</span><span class="dot">✦</span>
+        <span>Shimla</span><span class="dot">✦</span>
+        <span>Mussoorie</span><span class="dot">✦</span>
+        <span>Ooty</span><span class="dot">✦</span>
+        <span>Manali</span><span class="dot">✦</span>
+        <span>Darjeeling</span><span class="dot">✦</span>
+        <span>Mount Abu</span><span class="dot">✦</span>
+        <span>Shimla</span><span class="dot">✦</span>
+        <span>Mussoorie</span><span class="dot">✦</span>
+        <span>Ooty</span><span class="dot">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS PREVIEW -->
+  <section class="destinations" id="destinations">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Our Destinations</span>
+        <h2>India's Most <em>Breathtaking</em> Escapes</h2>
+        <p>Three handpicked destinations, each a masterclass in natural beauty and culture.</p>
+      </div>
+      <div class="destinations__grid">
+
+        <article class="dest-card reveal" tabindex="0" aria-label="Manali destination">
+          <div class="dest-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1579689189009-874f5cac2db5?w=800&q=80&auto=format&fit=crop"
+              alt="Three women lying on snow-covered ground in Manali"
+              loading="lazy"
+              width="800" height="600"
+            />
+          </div>
+          <div class="dest-card__body">
+            <div class="dest-card__meta">
+              <span class="badge badge--blue">Himachal Pradesh</span>
+              <span class="dest-card__alt">2050m altitude</span>
+            </div>
+            <h3>Manali</h3>
+            <p>Where the Beas river rushes through pine valleys and glaciers glitter under an endless sky.</p>
+            <a href="#pkg-manali" class="link-arrow">Explore packages
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="dest-card reveal reveal--delay-1" tabindex="0" aria-label="Darjeeling destination">
+          <div class="dest-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1637737118663-f1a53ee1d5a7?w=800&q=80&auto=format&fit=crop"
+              alt="Darjeeling city with mountains in the background"
+              loading="lazy"
+              width="800" height="600"
+            />
+          </div>
+          <div class="dest-card__body">
+            <div class="dest-card__meta">
+              <span class="badge badge--green">West Bengal</span>
+              <span class="dest-card__alt">2042m altitude</span>
+            </div>
+            <h3>Darjeeling</h3>
+            <p>Rolling emerald tea gardens, colonial charm, and Kanchenjunga towering at dawn.</p>
+            <a href="#pkg-darjeeling" class="link-arrow">Explore packages
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="dest-card reveal reveal--delay-2" tabindex="0" aria-label="Mount Abu destination">
+          <div class="dest-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1611076763501-55d80ccc93cb?w=800&q=80&auto=format&fit=crop"
+              alt="Person in yellow jacket on rock formation at Mount Abu"
+              loading="lazy"
+              width="800" height="600"
+            />
+          </div>
+          <div class="dest-card__body">
+            <div class="dest-card__meta">
+              <span class="badge badge--orange">Rajasthan</span>
+              <span class="dest-card__alt">1220m altitude</span>
+            </div>
+            <h3>Mount Abu</h3>
+            <p>Rajasthan's only hill station — serene lakes, marble temples, and cool desert breezes.</p>
+            <a href="#pkg-mount-abu" class="link-arrow">Explore packages
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Tour Packages</span>
+        <h2>Handcrafted <em>Itineraries</em></h2>
+        <p>Each package is designed to give you the most authentic, comfortable, and memorable experience.</p>
+      </div>
+
+      <!-- MANALI PACKAGE -->
+      <div class="package-block" id="pkg-manali">
+        <div class="package-block__hero reveal">
+          <img
+            src="https://images.unsplash.com/photo-1597167231350-d057a45dc868?w=1200&q=80&auto=format&fit=crop"
+            alt="People near mountain park in Manali during daytime"
+            loading="lazy"
+            width="1200" height="600"
+          />
+          <div class="package-block__hero-content">
+            <h3>Manali Magic</h3>
+            <p>Snow peaks, river rafting & Rohtang Pass</p>
+          </div>
+        </div>
+        <div class="package-block__cards">
+          <div class="pkg-card reveal" tabindex="0">
+            <div class="pkg-card__top">
+              <div>
+                <h4>Weekend Escape</h4>
+                <span class="pkg-card__duration">3 Nights / 4 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹8,499</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Hotel stay (3 nights) with breakfast
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Rohtang Pass & Solang Valley excursion
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Manali-Manali private transfers
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Dedicated travel guide
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Book This Trip</a>
+          </div>
+
+          <div class="pkg-card pkg-card--featured reveal reveal--delay-1" tabindex="0">
+            <div class="pkg-card__badge">Most Popular</div>
+            <div class="pkg-card__top">
+              <div>
+                <h4>Himalayan Explorer</h4>
+                <span class="pkg-card__duration">5 Nights / 6 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹14,999</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Premium resort (5 nights) all meals
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                River rafting + snow sports
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Spiti Valley day trip
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Volvo AC bus transfers (roundtrip)
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Bonfire + cultural evening
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--white btn--full">Book This Trip</a>
+          </div>
+
+          <div class="pkg-card reveal reveal--delay-2" tabindex="0">
+            <div class="pkg-card__top">
+              <div>
+                <h4>Luxury Retreat</h4>
+                <span class="pkg-card__duration">7 Nights / 8 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹28,999</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                5-star heritage property
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Private chauffeur service
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Paragliding + camping experience
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Spa & wellness sessions
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Book This Trip</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DARJEELING PACKAGE -->
+      <div class="package-block package-block--reverse" id="pkg-darjeeling">
+        <div class="package-block__hero reveal">
+          <img
+            src="https://images.unsplash.com/photo-1590256518627-c9f8a6855185?w=1200&q=80&auto=format&fit=crop"
+            alt="Snow-covered Himalayan peaks above Darjeeling under blue sky"
+            loading="lazy"
+            width="1200" height="600"
+          />
+          <div class="package-block__hero-content">
+            <h3>Darjeeling Dreamer</h3>
+            <p>Tea gardens, toy trains & Himalayan vistas</p>
+          </div>
+        </div>
+        <div class="package-block__cards">
+          <div class="pkg-card reveal" tabindex="0">
+            <div class="pkg-card__top">
+              <div>
+                <h4>Quick Getaway</h4>
+                <span class="pkg-card__duration">3 Nights / 4 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹7,999</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Boutique hotel (3 nights) + breakfast
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Tiger Hill sunrise viewpoint
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Tea garden walk & tasting
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                NJP/Bagdogra airport transfers
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Book This Trip</a>
+          </div>
+
+          <div class="pkg-card pkg-card--featured reveal reveal--delay-1" tabindex="0">
+            <div class="pkg-card__badge">Most Popular</div>
+            <div class="pkg-card__top">
+              <div>
+                <h4>Hills & Heritage</h4>
+                <span class="pkg-card__duration">5 Nights / 6 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹13,499</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Heritage bungalow stays
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Darjeeling Himalayan Railway ride
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Sikkim border day trip
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                All meals + evening high tea
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Buddhist monastery tour
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--white btn--full">Book This Trip</a>
+          </div>
+
+          <div class="pkg-card reveal reveal--delay-2" tabindex="0">
+            <div class="pkg-card__top">
+              <div>
+                <h4>Signature Journey</h4>
+                <span class="pkg-card__duration">7 Nights / 8 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹24,999</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Luxury Glenburn Tea Estate stay
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Private guide + naturalist
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Sandakphu trek option
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Helicopter transfer available
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Book This Trip</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MOUNT ABU PACKAGE -->
+      <div class="package-block" id="pkg-mount-abu">
+        <div class="package-block__hero reveal">
+          <img
+            src="https://images.unsplash.com/photo-1504803184203-dd2dba6aa00e?w=1200&q=80&auto=format&fit=crop"
+            alt="Bird's eye view of mountains and forest at Mount Abu"
+            loading="lazy"
+            width="1200" height="600"
+          />
+          <div class="package-block__hero-content">
+            <h3>Mount Abu Serenity</h3>
+            <p>Marble temples, Nakki Lake & cool desert nights</p>
+          </div>
+        </div>
+        <div class="package-block__cards">
+          <div class="pkg-card reveal" tabindex="0">
+            <div class="pkg-card__top">
+              <div>
+                <h4>Short Break</h4>
+                <span class="pkg-card__duration">2 Nights / 3 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹5,999</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Hotel (2 nights) + breakfast
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Dilwara temples & Nakki Lake
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Sunset Point visit
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Abu Road station transfers
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Book This Trip</a>
+          </div>
+
+          <div class="pkg-card pkg-card--featured reveal reveal--delay-1" tabindex="0">
+            <div class="pkg-card__badge">Most Popular</div>
+            <div class="pkg-card__top">
+              <div>
+                <h4>Desert Hill Retreat</h4>
+                <span class="pkg-card__duration">4 Nights / 5 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹11,499</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Resort stay with mountain view
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Guru Shikhar peak excursion
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Boating on Nakki Lake
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                All meals + evening bonfire
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Wildlife sanctuary walk
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--white btn--full">Book This Trip</a>
+          </div>
+
+          <div class="pkg-card reveal reveal--delay-2" tabindex="0">
+            <div class="pkg-card__top">
+              <div>
+                <h4>Royal Rajasthan</h4>
+                <span class="pkg-card__duration">6 Nights / 7 Days</span>
+              </div>
+              <div class="pkg-card__price">
+                <span class="pkg-card__from">from</span>
+                <strong>₹21,999</strong>
+                <span class="pkg-card__per">per person</span>
+              </div>
+            </div>
+            <ul class="pkg-card__includes" aria-label="Package inclusions">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Heritage haveli accommodation
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Udaipur + Mount Abu combo
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Luxury vehicle throughout
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="#0EA5E9" stroke-width="1.2"/><path d="M5 8L7 10L11 6" stroke="#0EA5E9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Ayurvedic spa & yoga sessions
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Book This Trip</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Why Choose Us</span>
+        <h2>Travel the Way It <em>Should Be</em></h2>
+      </div>
+      <div class="why-us__grid">
+        <div class="why-card reveal" tabindex="0">
+          <div class="why-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M14 3L17.5 10.5L26 11.5L20 17.5L21.5 26L14 22L6.5 26L8 17.5L2 11.5L10.5 10.5L14 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h4>Curated Experiences</h4>
+          <p>Every itinerary is crafted by destination experts who've walked the paths themselves.</p>
+        </div>
+        <div class="why-card reveal reveal--delay-1" tabindex="0">
+          <div class="why-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M9 14L12.5 17.5L19 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h4>Zero Hidden Costs</h4>
+          <p>The price you see is the price you pay. No surprises, no last-minute add-ons.</p>
+        </div>
+        <div class="why-card reveal reveal--delay-2" tabindex="0">
+          <div class="why-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M14 4C14 4 5 9 5 16C5 20.4 9.1 24 14 24C18.9 24 23 20.4 23 16C23 9 14 4 14 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M14 12V16L17 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h4>24/7 Support</h4>
+          <p>Our travel concierge is reachable around the clock, wherever you are in the world.</p>
+        </div>
+        <div class="why-card reveal reveal--delay-3" tabindex="0">
+          <div class="why-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="4" y="8" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M9 8V6C9 4.9 10.3 4 12 4H16C17.7 4 19 4.9 19 6V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M14 14V18M12 16H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h4>Flexible Booking</h4>
+          <p>Plans change. We offer free rescheduling up to 7 days before departure.</p>
+        </div>
+        <div class="why-card reveal reveal--delay-1" tabindex="0">
+          <div class="why-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M6 20L14 6L22 20H6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M14 13V16M14 18V18.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h4>Safety First</h4>
+          <p>All trips include travel insurance, vetted accommodations, and emergency protocols.</p>
+        </div>
+        <div class="why-card reveal reveal--delay-2" tabindex="0">
+          <div class="why-card__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="19" cy="19" r="5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M14 14L15.5 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h4>Small Groups</h4>
+          <p>We cap group tours at 12 people, ensuring personal attention and deeper connections.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Traveller Stories</span>
+        <h2>Journeys That <em>Changed Lives</em></h2>
+      </div>
+      <div class="testimonials__grid">
+        <figure class="testi-card reveal" tabindex="0">
+          <div class="testi-card__stars" aria-label="5 out of 5 stars">
+            <svg width="80" height="14" viewBox="0 0 80 14" fill="#EA580C" aria-hidden="true"><path d="M7 1L8.5 5.5H13.5L9.5 8L11 12.5L7 10L3 12.5L4.5 8L0.5 5.5H5.5L7 1Z"/><path d="M23 1L24.5 5.5H29.5L25.5 8L27 12.5L23 10L19 12.5L20.5 8L16.5 5.5H21.5L23 1Z"/><path d="M39 1L40.5 5.5H45.5L41.5 8L43 12.5L39 10L35 12.5L36.5 8L32.5 5.5H37.5L39 1Z"/><path d="M55 1L56.5 5.5H61.5L57.5 8L59 12.5L55 10L51 12.5L52.5 8L48.5 5.5H53.5L55 1Z"/><path d="M71 1L72.5 5.5H77.5L73.5 8L75 12.5L71 10L67 12.5L68.5 8L64.5 5.5H69.5L71 1Z"/></svg>
+          </div>
+          <blockquote>
+            "The Manali Explorer package was beyond anything I expected. Our guide knew every secret viewpoint — the Spiti Valley detour alone was worth the entire trip. TravelTek genuinely cares."
+          </blockquote>
+          <figcaption>
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&q=80&auto=format&fit=crop&crop=face"
+              alt="Portrait of Arjun Mehta"
+              loading="lazy"
+              width="48" height="48"
+            />
+            <div>
+              <strong>Arjun Mehta</strong>
+              <span>Manali Explorer, Oct 2024</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="testi-card reveal reveal--delay-1" tabindex="0">
+          <div class="testi-card__stars" aria-label="5 out of 5 stars">
+            <svg width="80" height="14" viewBox="0 0 80 14" fill="#EA580C" aria-hidden="true"><path d="M7 1L8.5 5.5H13.5L9.5 8L11 12.5L7 10L3 12.5L4.5 8L0.5 5.5H5.5L7 1Z"/><path d="M23 1L24.5 5.5H29.5L25.5 8L27 12.5L23 10L19 12.5L20.5 8L16.5 5.5H21.5L23 1Z"/><path d="M39 1L40.5 5.5H45.5L41.5 8L43 12.5L39 10L35 12.5L36.5 8L32.5 5.5H37.5L39 1Z"/><path d="M55 1L56.5 5.5H61.5L57.5 8L59 12.5L55 10L51 12.5L52.5 8L48.5 5.5H53.5L55 1Z"/><path d="M71 1L72.5 5.5H77.5L73.5 8L75 12.5L71 10L67 12.5L68.5 8L64.5 5.5H69.5L71 1Z"/></svg>
+          </div>
+          <blockquote>
+            "Darjeeling at sunrise from Tiger Hill — I'll never forget it. The toy train, the mist, the kindness of the locals. TravelTek put together every detail perfectly. Already booked again."
+          </blockquote>
+          <figcaption>
+            <img
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&q=80&auto=format&fit=crop&crop=face"
+              alt="Portrait of Priya Sharma"
+              loading="lazy"
+              width="48" height="48"
+            />
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Darjeeling Heritage, Dec 2024</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="testi-card reveal reveal--delay-2" tabindex="0">
+          <div class="testi-card__stars" aria-label="5 out of 5 stars">
+            <svg width="80" height="14" viewBox="0 0 80 14" fill="#EA580C" aria-hidden="true"><path d="M7 1L8.5 5.5H13.5L9.5 8L11 12.5L7 10L3 12.5L4.5 8L0.5 5.5H5.5L7 1Z"/><path d="M23 1L24.5 5.5H29.5L25.5 8L27 12.5L23 10L19 12.5L20.5 8L16.5 5.5H21.5L23 1Z"/><path d="M39 1L40.5 5.5H45.5L41.5 8L43 12.5L39 10L35 12.5L36.5 8L32.5 5.5H37.5L39 1Z"/><path d="M55 1L56.5 5.5H61.5L57.5 8L59 12.5L55 10L51 12.5L52.5 8L48.5 5.5H53.5L55 1Z"/><path d="M71 1L72.5 5.5H77.5L73.5 8L75 12.5L71 10L67 12.5L68.5 8L64.5 5.5H69.5L71 1Z"/></svg>
+          </div>
+          <blockquote>
+            "Mount Abu in May — a cool retreat when the plains were baking. The Dilwara temples were stunning, the haveli stay was magical, and the food was incredible. Highly recommended."
+          </blockquote>
+          <figcaption>
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&q=80&auto=format&fit=crop&crop=face"
+              alt="Portrait of Rahul Verma"
+              loading="lazy"
+              width="48" height="48"
+            />
+            <div>
+              <strong>Rahul Verma</strong>
+              <span>Mount Abu Royal, May 2024</span>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="cta-strip__bg">
+      <img
+        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1400&q=80&auto=format&fit=crop"
+        alt="Panoramic mountain landscape at golden hour"
+        loading="lazy"
+        width="1400" height="600"
+      />
+      <div class="cta-strip__overlay"></div>
+    </div>
+    <div class="container cta-strip__content reveal">
+      <h2>Your Next Adventure<br/><em>Starts with One Message</em></h2>
+      <p>Let us plan the perfect trip while you focus on the memories.</p>
+      <a href="#contact" class="btn btn--primary btn--large">Plan My Trip</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__info reveal">
+          <span class="label">Get in Touch</span>
+          <h2>Let's Plan Your <em>Perfect</em> Trip</h2>
+          <p>Tell us your dream destination, travel dates, and group size — we'll craft a personalised itinerary within 24 hours.</p>
+          <ul class="contact__details" aria-label="Contact details">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 11C11.66 11 13 9.66 13 8C13 6.34 11.66 5 10 5C8.34 5 7 6.34 7 8C7 9.66 8.34 11 10 11Z" stroke="currentColor" stroke-width="1.5"/><path d="M10 2C7.24 2 4 4.13 4 8.2C4 11 6.55 14.41 10 18C13.45 14.41 16 11 16 8.2C16 4.13 12.76 2 10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              <span>Mumbai, Maharashtra, India</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5C3 3.9 3.9 3 5 3H7.27L8.47 6.27L7.07 7.67C7.03 7.71 7.01 7.76 7.01 7.81C7 8 7.14 9.67 8.5 11C9.86 12.33 11.53 12.47 11.72 12.47C11.77 12.47 11.82 12.45 11.86 12.41L13.28 11H17L17 15C17 16.1 16.1 17 15 17C8.37 17 3 11.63 3 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 7L10 12L18 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <a href="mailto:hello@traveltek.in">hello@traveltek.in</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal reveal--delay-1" id="contactForm" novalidate aria-label="Trip enquiry form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="firstName" name="firstName" autocomplete="given-name" required placeholder="Priya" />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="lastName" name="lastName" autocomplete="family-name" required placeholder="Sharma" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="priya@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="destination">Destination of Interest <span aria-hidden="true">*</span></label>
+            <select id="destination" name="destination" required>
+              <option value="" disabled selected>Choose a destination</option>
+              <option value="manali">Manali, Himachal Pradesh</option>
+              <option value="darjeeling">Darjeeling, West Bengal</option>
+              <option value="mount-abu">Mount Abu, Rajasthan</option>
+              <option value="custom">Custom Destination</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Dream Trip</label>
+            <textarea id="message" name="message" rows="4" placeholder="Dates, group size, special requests…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span>Send Enquiry</span>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9H15M10 4L15 9L10 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="form-note" role="note">We respond within 24 hours. Your data is never shared.</div>
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#0EA5E9" stroke-width="1.5"/><path d="M7 12L10.5 15.5L17 9" stroke="#0EA5E9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p>Thank you! We'll reach out within 24 hours with your personalised itinerary.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo footer__logo" aria-label="TravelTek home">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M14 4C14 4 8 10 8 15.5C8 18.5 10.7 21 14 21C17.3 21 20 18.5 20 15.5C20 10 14 4 14 4Z" fill="currentColor" opacity="0.85"/>
+            <path d="M6 13H22M10 8.5L18 19.5" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <span>TravelTek</span>
+        </a>
+        <p>Curated travel experiences across India's most extraordinary landscapes.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer navigation">
+        <div class="footer__col">
+          <h5>Destinations</h5>
+          <ul role="list">
+            <li><a href="#pkg-manali">Manali</a></li>
+            <li><a href="#pkg-darjeeling">Darjeeling</a></li>
+            <li><a href="#pkg-mount-abu">Mount Abu</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <ul role="list">
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 TravelTek Pvt. Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
